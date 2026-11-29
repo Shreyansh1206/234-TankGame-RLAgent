@@ -1,0 +1,382 @@
+{
+"12": {
+"kind": "arena",
+"game": "tanks",
+"layout": "corner4",
+"players": 4,
+"mode": "unknown",
+"arena": "sand_bricks_bushes"
+},
+"16": {
+"kind": "arena",
+"game": "tanks",
+"layout": "corner4",
+"players": 4,
+"mode": "unknown",
+"arena": "sand_barriers"
+},
+"36": {
+"kind": "arena",
+"game": "tanks",
+"layout": "corner4",
+"players": 4,
+"mode": "unknown",
+"arena": "sand_barriers"
+},
+"45": {
+"kind": "arena",
+"game": "tanks",
+"layout": "corner4",
+"players": 4,
+"mode": "unknown",
+"arena": "sand_barriers"
+},
+"55": {
+"kind": "arena",
+"game": "tanks",
+"layout": "corner4",
+"players": 4,
+"mode": "unknown",
+"arena": "sand_barriers"
+},
+"14": {
+"kind": "arena",
+"game": "tanks",
+"layout": "corner4",
+"players": 4,
+"mode": "unknown",
+"arena": "sand_barriers"
+},
+"9": {
+"kind": "arena",
+"game": "tanks",
+"layout": "corner4",
+"players": 4,
+"mode": "unknown",
+"arena": "ice_arena"
+},
+"27": {
+"kind": "arena",
+"game": "tanks",
+"layout": "corner4",
+"players": 4,
+"mode": "unknown",
+"arena": "ice_arena"
+},
+"13": {
+"kind": "arena",
+"game": "tanks",
+"layout": "side6",
+"players": 6,
+"mode": "unknown",
+"arena": "green_grass_6p"
+},
+"6": {
+"kind": "arena",
+"game": "tanks",
+"layout": "side6",
+"players": 6,
+"mode": "unknown",
+"arena": "ice_boxes_6p"
+},
+"21": {
+"kind": "arena",
+"game": "tanks",
+"layout": "side6",
+"players": 6,
+"mode": "unknown",
+"arena": "brown_wood_6p"
+},
+"19": {
+"kind": "arena",
+"game": "tanks",
+"layout": "side6",
+"players": 6,
+"mode": "unknown",
+"arena": "wood_books_6p"
+},
+"28": {
+"kind": "arena",
+"game": "tanks",
+"layout": "side6",
+"players": 6,
+"mode": "unknown",
+"arena": "orange_dark_6p"
+},
+"25": {
+"kind": "menu",
+"game": "tanks"
+},
+"17": {
+"kind": "menu",
+"game": "tanks"
+},
+"4": {
+"kind": "menu",
+"game": "tanks"
+},
+"39": {
+"kind": "menu",
+"game": "tanks"
+},
+"68": {
+"kind": "menu",
+"game": "tanks"
+},
+"26": {
+"kind": "menu",
+"game": "tanks"
+},
+"59": {
+"kind": "menu",
+"game": "tanks"
+},
+"50": {
+"kind": "menu",
+"game": "tanks"
+},
+"0": {
+"kind": "other",
+"game": "other"
+},
+"1": {
+"kind": "other",
+"game": "other"
+},
+"2": {
+"kind": "other",
+"game": "other"
+},
+"3": {
+"kind": "other",
+"game": "other"
+},
+"5": {
+"kind": "other",
+"game": "other"
+},
+"7": {
+"kind": "other",
+"game": "other"
+},
+"8": {
+"kind": "other",
+"game": "other"
+},
+"10": {
+"kind": "other",
+"game": "other"
+},
+"11": {
+"kind": "other",
+"game": "other"
+},
+"15": {
+"kind": "other",
+"game": "other"
+},
+"18": {
+"kind": "other",
+"game": "other"
+},
+"20": {
+"kind": "other",
+"game": "other"
+},
+"22": {
+"kind": "other",
+"game": "other"
+},
+"23": {
+"kind": "other",
+"game": "other"
+},
+"24": {
+"kind": "other",
+"game": "other"
+},
+"29": {
+"kind": "other",
+"game": "other"
+},
+"30": {
+"kind": "other",
+"game": "other"
+},
+"31": {
+"kind": "other",
+"game": "other"
+},
+"32": {
+"kind": "other",
+"game": "other"
+},
+"33": {
+"kind": "other",
+"game": "other"
+},
+"34": {
+"kind": "other",
+"game": "other"
+},
+"35": {
+"kind": "other",
+"game": "other"
+},
+"37": {
+"kind": "other",
+"game": "other"
+},
+"38": {
+"kind": "other",
+"game": "other"
+},
+"40": {
+"kind": "other",
+"game": "other"
+},
+"41": {
+"kind": "other",
+"game": "other"
+},
+"42": {
+"kind": "other",
+"game": "other"
+},
+"43": {
+"kind": "other",
+"game": "other"
+},
+"44": {
+"kind": "other",
+"game": "other"
+},
+"46": {
+"kind": "other",
+"game": "other"
+},
+"47": {
+"kind": "other",
+"game": "other"
+},
+"48": {
+"kind": "other",
+"game": "other"
+},
+"49": {
+"kind": "other",
+"game": "other"
+},
+"51": {
+"kind": "other",
+"game": "other"
+},
+"52": {
+"kind": "other",
+"game": "other"
+},
+"53": {
+"kind": "other",
+"game": "other"
+},
+"54": {
+"kind": "other",
+"game": "other"
+},
+"56": {
+"kind": "other",
+"game": "other"
+},
+"57": {
+"kind": "other",
+"game": "other"
+},
+"58": {
+"kind": "other",
+"game": "other"
+},
+"60": {
+"kind": "other",
+"game": "other"
+},
+"61": {
+"kind": "other",
+"game": "other"
+},
+"62": {
+"kind": "other",
+"game": "other"
+},
+"63": {
+"kind": "other",
+"game": "other"
+},
+"64": {
+"kind": "other",
+"game": "other"
+},
+"65": {
+"kind": "other",
+"game": "other"
+},
+"66": {
+"kind": "other",
+"game": "other"
+},
+"67": {
+"kind": "other",
+"game": "other"
+},
+"69": {
+"kind": "other",
+"game": "other"
+},
+"70": {
+"kind": "other",
+"game": "other"
+},
+"71": {
+"kind": "other",
+"game": "other"
+},
+"72": {
+"kind": "other",
+"game": "other"
+},
+"73": {
+"kind": "other",
+"game": "other"
+},
+"74": {
+"kind": "other",
+"game": "other"
+},
+"75": {
+"kind": "other",
+"game": "other"
+},
+"76": {
+"kind": "other",
+"game": "other"
+},
+"77": {
+"kind": "other",
+"game": "other"
+},
+"78": {
+"kind": "other",
+"game": "other"
+},
+"79": {
+"kind": "other",
+"game": "other"
+},
+"80": {
+"kind": "other",
+"game": "other"
+},
+"81": {
+"kind": "other",
+"game": "other"
+}
+}

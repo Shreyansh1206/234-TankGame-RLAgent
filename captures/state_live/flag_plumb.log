@@ -1,0 +1,4 @@
+layout emulator
+  replay tapped
+map 4 (rmTank6P4) -> agent runs/t4/flag_now.pt
+round start (run 401529, step 173)

@@ -1,0 +1,22 @@
+app came up squeezed - relaunching
+layout emulator
+map 4 (rmTank6P4) -> agent runs/t4/flag_latest.pt
+round start (run 299114, step 191)
+round over: red 0 blue 2 -> agent win  (t=37.9s, decisions 904, shots red 54 blue 59, aim presses 0)
+  replay tapped
+round start (run 416459, step 1)
+round over: red 0 blue 2 -> agent win  (t=35.8s, decisions 1074, shots red 71 blue 74, aim presses 0)
+  replay tapped
+round start (run 920007, step 1)
+round over: red 0 blue 2 -> agent win  (t=74.1s, decisions 2223, shots red 133 blue 140, aim presses 0)
+  replay tapped
+round start (run 100081, step 1)
+round over: red 0 blue 2 -> agent win  (t=23.5s, decisions 705, shots red 46 blue 44, aim presses 0)
+  replay tapped
+round start (run 668843, step 1)
+round over: red 0 blue 2 -> agent win  (t=50.9s, decisions 1525, shots red 94 blue 96, aim presses 0)
+  replay tapped
+round start (run 9474, step 1)
+round over: red 0 blue 2 -> agent win  (t=91.1s, decisions 2732, shots red 165 blue 171, aim presses 0)
+  replay tapped
+round start (run 950126, step 1)

@@ -1,0 +1,4 @@
+{"red": 1, "blue": 3, "result": "win", "shots": [37, 23], "t": 13.6, "policy": "runs/best/ck2342e_endgame.pt", "red_ace": null, "delay": 2}
+{"red": 1, "blue": 3, "result": "win", "shots": [25, 21], "t": 10.9, "policy": "runs/best/ck2342e_endgame.pt", "red_ace": null, "delay": 2}
+{"red": 1, "blue": 3, "result": "win", "shots": [20, 11], "t": 9.4, "policy": "runs/best/ck2342e_endgame.pt", "red_ace": null, "delay": 2}
+{"red": 3, "blue": 2, "result": "loss", "shots": [26, 40], "t": 21.0, "policy": "runs/best/ck2342e_endgame.pt", "red_ace": null, "delay": 2}

@@ -1,0 +1,56 @@
+layout emulator
+round start (run 863246, step 198)
+round over: red 3 blue 0 -> agent loss  (t=21.0s, decisions 396, shots red 34 blue 37)
+  replay tapped
+round start (run 753068, step 1)
+round over: red 3 blue 2 -> agent loss  (t=18.6s, decisions 556, shots red 37 blue 42)
+  replay tapped
+round start (run 708081, step 1)
+round over: red 1 blue 3 -> agent win  (t=13.6s, decisions 407, shots red 22 blue 24)
+  replay tapped
+round start (run 865362, step 1)
+round over: red 3 blue 2 -> agent loss  (t=24.9s, decisions 745, shots red 45 blue 51)
+  replay tapped
+round start (run 451371, step 1)
+round over: red 2 blue 3 -> agent win  (t=16.7s, decisions 501, shots red 39 blue 39)
+  replay tapped
+round start (run 617512, step 1)
+round over: red 1 blue 3 -> agent win  (t=8.6s, decisions 256, shots red 17 blue 22)
+  replay tapped
+round start (run 659937, step 1)
+round over: red 3 blue 1 -> agent loss  (t=16.9s, decisions 504, shots red 36 blue 37)
+  replay tapped
+round start (run 937292, step 1)
+round over: red 0 blue 3 -> agent win  (t=10.8s, decisions 322, shots red 21 blue 30)
+  replay tapped
+round start (run 834876, step 1)
+round over: red 3 blue 2 -> agent loss  (t=30.0s, decisions 898, shots red 51 blue 66)
+  replay tapped
+round start (run 828324, step 1)
+round over: red 1 blue 3 -> agent win  (t=15.9s, decisions 476, shots red 26 blue 39)
+  replay tapped
+round start (run 335871, step 1)
+round over: red 2 blue 3 -> agent win  (t=28.9s, decisions 865, shots red 47 blue 62)
+  replay tapped
+round start (run 209420, step 1)
+round over: red 1 blue 3 -> agent win  (t=16.7s, decisions 501, shots red 28 blue 38)
+  replay tapped
+round start (run 752343, step 1)
+round over: red 3 blue 2 -> agent loss  (t=18.6s, decisions 556, shots red 43 blue 49)
+  replay tapped
+round start (run 723781, step 1)
+round over: red 3 blue 2 -> agent loss  (t=23.6s, decisions 708, shots red 52 blue 51)
+  replay tapped
+round start (run 881156, step 1)
+round over: red 1 blue 3 -> agent win  (t=18.5s, decisions 555, shots red 39 blue 40)
+  replay tapped
+round start (run 464120, step 1)
+round over: red 2 blue 3 -> agent win  (t=15.5s, decisions 463, shots red 24 blue 40)
+  replay tapped
+round start (run 177994, step 1)
+round over: red 2 blue 3 -> agent win  (t=20.7s, decisions 619, shots red 35 blue 45)
+  replay tapped
+round start (run 898722, step 1)
+round over: red 1 blue 3 -> agent win  (t=14.9s, decisions 446, shots red 28 blue 36)
+  replay tapped
+round start (run 399154, step 1)

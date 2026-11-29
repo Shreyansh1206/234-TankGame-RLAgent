@@ -1,0 +1,1 @@
+{"red": 2, "blue": 0, "result": "loss", "shots": [243, 251], "aim": false, "t": 138.2, "policy": "runs/t4/flag_latest.pt", "red_ace": null, "delay": 2}

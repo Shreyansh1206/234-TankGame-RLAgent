@@ -1,0 +1,1 @@
+{"red": 2, "blue": 0, "result": "loss", "shots": [51, 60], "aim": true, "t": 42.5, "policy": "runs/t5/t8_f3_pick5.pt", "red_ace": null, "delay": 2, "map": "3"}

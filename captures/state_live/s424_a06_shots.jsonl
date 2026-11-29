@@ -1,0 +1,11 @@
+{"red": 2, "blue": 3, "result": "win", "shots": [47, 65], "t": 35.5, "policy": "runs/t2_aws/ck424.pt", "red_ace": 0.6, "delay": 3}
+{"red": 3, "blue": 2, "result": "loss", "shots": [51, 42], "t": 23.3, "policy": "runs/t2_aws/ck424.pt", "red_ace": 0.6, "delay": 3}
+{"red": 3, "blue": 1, "result": "loss", "shots": [41, 48], "t": 21.2, "policy": "runs/t2_aws/ck424.pt", "red_ace": 0.6, "delay": 3}
+{"red": 1, "blue": 3, "result": "win", "shots": [26, 29], "t": 13.7, "policy": "runs/t2_aws/ck424.pt", "red_ace": 0.6, "delay": 3}
+{"red": 3, "blue": 1, "result": "loss", "shots": [13, 27], "t": 6.6, "policy": "runs/t2_aws/ck424.pt", "red_ace": 0.6, "delay": 3}
+{"red": 3, "blue": 1, "result": "loss", "shots": [41, 52], "t": 21.5, "policy": "runs/t2_aws/ck424.pt", "red_ace": 0.6, "delay": 3}
+{"red": 3, "blue": 1, "result": "loss", "shots": [10, 20], "t": 5.8, "policy": "runs/t2_aws/ck424.pt", "red_ace": 0.6, "delay": 3}
+{"red": 3, "blue": 2, "result": "loss", "shots": [39, 50], "t": 22.1, "policy": "runs/t2_aws/ck424.pt", "red_ace": 0.6, "delay": 3}
+{"red": 3, "blue": 2, "result": "loss", "shots": [49, 70], "t": 29.4, "policy": "runs/t2_aws/ck424.pt", "red_ace": 0.6, "delay": 3}
+{"red": 2, "blue": 3, "result": "win", "shots": [39, 49], "t": 19.7, "policy": "runs/t2_aws/ck424.pt", "red_ace": 0.6, "delay": 3}
+{"red": 3, "blue": 1, "result": "loss", "shots": [35, 38], "t": 16.5, "policy": "runs/t2_aws/ck424.pt", "red_ace": 0.6, "delay": 3}

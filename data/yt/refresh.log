@@ -1,0 +1,16 @@
+[08:06] sample
+[08:12] extend2
+hold-out: arena precision 0.964  arena recall 0.944  (n arena 774, n pred 758)
+226 new videos; 878 tank-arena samples: {'ice_arena_4p': 330, 'sand_barriers': 197, 'ice_6p': 120, 'sand_rocks_bushes': 90, 'sand_bricks_bushes': 82, 'sand_gray_maze': 37, 'sand_killing_6p': 22}
+[08:16] orange
+orange filter: arena samples 8714 -> 8696
+[08:18] label_all
+[08:33] stats
+[08:33] presses
+[08:41] states
+[08:44] dataset
+403/719 segments -> 455884 examples (4.22 player-hours), 280 videos, press rate 0.403
+[08:44] curve ffa
+[08:46] curve press
+[08:56] aim
+[08:56] DONE

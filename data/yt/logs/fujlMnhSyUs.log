@@ -1,0 +1,2 @@
+Deprecated Feature: Support for Python version 3.10 has been deprecated. Please update to Python 3.11 or above
+ERROR: [download] Got error: [Errno -3] Temporary failure in name resolution. Giving up after 5 retries

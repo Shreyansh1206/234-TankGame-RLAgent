@@ -1,0 +1,50 @@
+agent checkpoint: runs/best/ck2342e_endgame.pt   (phone D6WWMFAIGYHY8D7D)
+layout cutout-left
+pygame 2.6.1 (SDL 2.28.4, Python 3.10.12)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+round start (run 900311, step 1)
+round over: red 1 blue 3 -> agent win  (t=19.9s, decisions 487, shots red 12 blue 27)
+round start (run 695001, step 1)
+round over: red 1 blue 3 -> agent win  (t=17.8s, decisions 473, shots red 18 blue 39)
+round start (run 66911, step 1)
+round over: red 3 blue 2 -> agent loss  (t=23.3s, decisions 629, shots red 20 blue 35)
+round start (run 94466, step 1)
+round over: red 3 blue 2 -> agent loss  (t=25.3s, decisions 635, shots red 26 blue 37)
+round start (run 709116, step 1)
+round over: red 0 blue 3 -> agent win  (t=11.9s, decisions 324, shots red 14 blue 8)
+round start (run 755042, step 1)
+round over: red 1 blue 3 -> agent win  (t=22.6s, decisions 580, shots red 19 blue 38)
+round start (run 260156, step 1)
+round over: red 0 blue 3 -> agent win  (t=11.7s, decisions 350, shots red 17 blue 22)
+round start (run 659970, step 1)
+round over: red 0 blue 3 -> agent win  (t=4.9s, decisions 107, shots red 4 blue 9)
+round start (run 370399, step 1)
+round over: red 3 blue 2 -> agent loss  (t=24.2s, decisions 588, shots red 28 blue 35)
+round start (run 743623, step 2)
+round over: red 3 blue 0 -> agent loss  (t=27.9s, decisions 807, shots red 29 blue 47)
+round start (run 662033, step 1)
+round over: red 2 blue 3 -> agent win  (t=26.3s, decisions 699, shots red 27 blue 37)
+round start (run 703802, step 1)
+round over: red 1 blue 3 -> agent win  (t=13.5s, decisions 395, shots red 17 blue 29)
+round start (run 267505, step 1)
+round over: red 1 blue 3 -> agent win  (t=16.4s, decisions 402, shots red 20 blue 33)
+round start (run 616489, step 1)
+round over: red 1 blue 3 -> agent win  (t=9.3s, decisions 155, shots red 13 blue 18)
+round start (run 198868, step 1)
+round over: red 2 blue 3 -> agent win  (t=14.7s, decisions 285, shots red 20 blue 26)
+round start (run 371027, step 1)
+round over: red 2 blue 3 -> agent win  (t=19.5s, decisions 363, shots red 27 blue 39)
+round start (run 874787, step 2)
+round over: red 1 blue 3 -> agent win  (t=21.5s, decisions 406, shots red 22 blue 41)
+Traceback (most recent call last):
+  File "/home/shrey/Documents/234-agent/phone/state_live.py", line 238, in <module>
+    main()
+  File "/home/shrey/Documents/234-agent/phone/state_live.py", line 231, in main
+    release_all(); time.sleep(0.3)
+  File "/home/shrey/Documents/234-agent/phone/state_live.py", line 175, in release_all
+    c.up(BTN[j][0] + off, BTN[j][1], PID[j]); c.up(RED_BTN[j][0] + off, RED_BTN[j][1], RED_PID[j])
+  File "/home/shrey/Documents/234-agent/phone/scrcpy_client.py", line 202, in up
+    self.touch(ACTION_UP, x, y, pointer_id)
+  File "/home/shrey/Documents/234-agent/phone/scrcpy_client.py", line 196, in touch
+    self.ctrl_sock.sendall(msg)
+BrokenPipeError: [Errno 32] Broken pipe

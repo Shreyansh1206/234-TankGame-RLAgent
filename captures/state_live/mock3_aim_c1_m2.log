@@ -1,0 +1,4 @@
+layout emulator
+map 2 (rmTank6P2) -> agent runs/t6/t3map2_end.pt
+round start (run 740150, step 179)
+round over: red 2 blue 3 -> agent win  (t=28.4s, decisions 640, shots red 45 blue 28, aim presses 2)

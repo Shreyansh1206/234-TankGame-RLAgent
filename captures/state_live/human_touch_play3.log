@@ -1,0 +1,15 @@
+agent checkpoint: runs/t2_aws/ck2770e.pt   (phone D6WWMFAIGYHY8D7D)
+Traceback (most recent call last):
+  File "/home/shrey/Documents/234-agent/phone/state_live.py", line 241, in <module>
+    main()
+  File "/home/shrey/Documents/234-agent/phone/state_live.py", line 169, in main
+    with record.client() as c:
+  File "/home/shrey/Documents/234-agent/phone/scrcpy_client.py", line 117, in __enter__
+    return self.start()
+  File "/home/shrey/Documents/234-agent/phone/scrcpy_client.py", line 59, in start
+    adb("push", SERVER_JAR, DEVICE_JAR, serial=self.serial)
+  File "/home/shrey/Documents/234-agent/phone/scrcpy_client.py", line 38, in adb
+    return subprocess.run([ADB, *pre, *args], check=check, capture_output=True, text=True).stdout
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/shrey/Documents/234-agent/tools/platform-tools/adb', '-s', 'D6WWMFAIGYHY8D7D', 'push', '/home/shrey/Documents/234-agent/tools/scrcpy/scrcpy-server', '/data/local/tmp/scrcpy-server.jar']' returned non-zero exit status 1.

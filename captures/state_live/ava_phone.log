@@ -1,0 +1,17 @@
+layout cutout-right
+pygame 2.6.1 (SDL 2.28.4, Python 3.10.12)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+  replay tapped
+round start (run 854356, step 1)
+round over: red 1 blue 3 -> agent win  (t=13.6s, decisions 345, shots red 37 blue 23)
+  replay tapped
+round start (run 837920, step 1)
+round over: red 1 blue 3 -> agent win  (t=10.9s, decisions 184, shots red 25 blue 21)
+  replay tapped
+round start (run 706153, step 1)
+round over: red 1 blue 3 -> agent win  (t=9.4s, decisions 270, shots red 20 blue 11)
+  replay tapped
+round start (run 244093, step 1)
+round over: red 3 blue 2 -> agent loss  (t=21.0s, decisions 445, shots red 26 blue 40)
+  replay tapped
+round start (run 68200, step 1)

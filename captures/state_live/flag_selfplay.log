@@ -1,0 +1,9 @@
+layout emulator
+pygame 2.6.1 (SDL 2.28.4, Python 3.10.12)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+map 4 (rmTank6P4) -> agent runs/t4/flag_latest.pt
+round start (run 300371, step 191)
+round over: red 2 blue 0 -> agent loss  (t=138.2s, decisions 3794, shots red 243 blue 251, aim presses 0)
+  replay tapped
+  replay tapped
+round start (run 17769, step 1)

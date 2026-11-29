@@ -1,0 +1,31 @@
+VIDEOS: selected 1524, downloaded 1480 (47.7 GB), failed 46; labelled 1480 (349.4 h of video)
+resolutions: 688x480: 537, 686x480: 156, 640x360: 147, 640x480: 135, 854x480: 88, 480x360: 81
+videos containing at least one tank-arena segment: 576 of 1480; tank-arena footage 9.79 h in 1106 segments (median segment 21 s)
+
+BY ARENA / PLAYERS:
+  ice_arena_4p           4P   369 segments    3.25 h
+  sand_barriers          4P   329 segments    2.85 h
+  ice_6p                 6P   125 segments    1.93 h
+  sand_bricks_bushes     4P    94 segments    0.56 h
+  sand_rocks_bushes      4P    70 segments    0.50 h
+  sand_killing_6p        6P    65 segments    0.47 h
+  sand_gray_maze         4P    54 segments    0.23 h
+
+BUTTON VISIBILITY BY ARENA (segments all-visible / total, hours all-visible / total):
+  ice_arena_4p                  90/369 segments    0.47 /  3.25 h
+  sand_barriers                127/329 segments    0.67 /  2.85 h
+  ice_6p                         1/125 segments    0.01 /  1.93 h
+  sand_bricks_bushes            38/ 94 segments    0.17 /  0.56 h
+  sand_rocks_bushes             48/ 70 segments    0.29 /  0.50 h
+  sand_killing_6p                2/ 65 segments    0.01 /  0.47 h
+  sand_gray_maze                36/ 54 segments    0.14 /  0.23 h
+
+BUTTON VISIBILITY TAG (all expected buttons found and visible in >=95% of frames):
+  calibrated segments 1106: ALL VISIBLE 342 (1.77 h), NOT all visible 764 (8.02 h)
+    layout corner4 : 916 segments, visible 339 / not 577  (1.75 h visible, 5.64 h not)
+    layout side6   : 190 segments, visible 3 / not 187  (0.02 h visible, 2.37 h not)
+  not-visible breakdown (found/expected buttons): 0/4: 90, 0/6: 9, 1/4: 130, 1/6: 1, 2/4: 203, 3/4: 123, 3/6: 6, 4/4: 31, 4/6: 7, 5/6: 151, 6/6: 13
+  among fully-visible segments: mean visible fraction 1.000; mean fraction of button-frames pressed 0.284
+
+
+TOP CHANNELS by tank-arena hours: EAQ Gaming 6.7h, rgtime 0.2h, MR SEBITA 2.0 0.2h, ATRI FF 0.2h, وليد - Gaming 0.2h, Eduardo Vallejos 0.1h

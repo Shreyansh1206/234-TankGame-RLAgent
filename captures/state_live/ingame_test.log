@@ -1,0 +1,23 @@
+app came up squeezed - relaunching
+layout emulator
+  replay tapped
+round start (run 752490, step 176)
+round over: red 0 blue 3 -> agent win  (t=17.3s, decisions 305, shots red 0 blue 28)
+  replay tapped
+  replay tapped
+round start (run 236744, step 1)
+round over: red 0 blue 3 -> agent win  (t=9.5s, decisions 285, shots red 0 blue 9)
+  replay tapped
+  replay tapped
+round start (run 465045, step 1)
+round over: red 0 blue 3 -> agent win  (t=13.1s, decisions 391, shots red 0 blue 19)
+  replay tapped
+  replay tapped
+round start (run 768144, step 1)
+round over: red 0 blue 3 -> agent win  (t=9.8s, decisions 292, shots red 0 blue 16)
+  replay tapped
+round start (run 229577, step 1)
+round over: red 0 blue 3 -> agent win  (t=10.7s, decisions 320, shots red 0 blue 15)
+  replay tapped
+  replay tapped
+round start (run 674999, step 1)

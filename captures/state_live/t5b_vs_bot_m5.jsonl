@@ -1,0 +1,10 @@
+{"red": 0, "blue": 2, "result": "win", "shots": [37, 14], "aim": false, "t": 25.8, "policy": "runs/t5/t5b_50M.pt", "red_ace": null, "delay": 2, "map": "5"}
+{"red": 0, "blue": 2, "result": "win", "shots": [52, 47], "aim": false, "t": 24.2, "policy": "runs/t5/t5b_50M.pt", "red_ace": null, "delay": 2, "map": "5"}
+{"red": 0, "blue": 2, "result": "win", "shots": [55, 49], "aim": false, "t": 29.2, "policy": "runs/t5/t5b_50M.pt", "red_ace": null, "delay": 2, "map": "5"}
+{"red": 0, "blue": 2, "result": "win", "shots": [46, 27], "aim": false, "t": 21.5, "policy": "runs/t5/t5b_50M.pt", "red_ace": null, "delay": 2, "map": "5"}
+{"red": 0, "blue": 2, "result": "win", "shots": [54, 57], "aim": false, "t": 26.9, "policy": "runs/t5/t5b_50M.pt", "red_ace": null, "delay": 2, "map": "5"}
+{"red": 0, "blue": 2, "result": "win", "shots": [60, 44], "aim": false, "t": 29.5, "policy": "runs/t5/t5b_50M.pt", "red_ace": null, "delay": 2, "map": "5"}
+{"red": 0, "blue": 2, "result": "win", "shots": [40, 34], "aim": false, "t": 23.9, "policy": "runs/t5/t5b_50M.pt", "red_ace": null, "delay": 2, "map": "5"}
+{"red": 0, "blue": 2, "result": "win", "shots": [82, 84], "aim": false, "t": 49.2, "policy": "runs/t5/t5b_50M.pt", "red_ace": null, "delay": 2, "map": "5"}
+{"red": 0, "blue": 2, "result": "win", "shots": [35, 16], "aim": false, "t": 18.8, "policy": "runs/t5/t5b_50M.pt", "red_ace": null, "delay": 2, "map": "5"}
+{"red": 0, "blue": 2, "result": "win", "shots": [35, 18], "aim": false, "t": 16.6, "policy": "runs/t5/t5b_50M.pt", "red_ace": null, "delay": 2, "map": "5"}

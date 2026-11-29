@@ -1,0 +1,4 @@
+layout emulator
+map 1 (rmTank6P) -> agent runs/best/ck2342e_endgame.pt
+round start (run 43467, step 183)
+round over: red 3 blue 2 -> agent loss  (t=25.8s, decisions 555, shots red 41 blue 26, aim presses 0)

@@ -1,0 +1,5 @@
+app came up squeezed - relaunching
+layout emulator
+map 3 (rmTank6P3) -> agent runs/t5/t8_f3_pick5.pt
+round start (run 30254, step 178)
+round over: red 0 blue 2 -> agent win  (t=35.2s, decisions 837, shots red 49 blue 40, aim presses 0)

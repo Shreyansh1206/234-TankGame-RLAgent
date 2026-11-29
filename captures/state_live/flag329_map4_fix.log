@@ -1,0 +1,22 @@
+layout emulator
+  replay tapped
+map 4 (rmTank6P4) -> agent runs/t4/flag_329.pt
+round start (run 70563, step 182)
+round over: red 0 blue 2 -> agent win  (t=76.3s, decisions 2071, shots red 99 blue 123, aim presses 0)
+  replay tapped
+round start (run 339295, step 1)
+round over: red 0 blue 2 -> agent win  (t=71.0s, decisions 2130, shots red 132 blue 106, aim presses 0)
+  replay tapped
+round start (run 191997, step 1)
+round over: red 0 blue 2 -> agent win  (t=127.0s, decisions 3810, shots red 250 blue 194, aim presses 0)
+  replay tapped
+round start (run 751541, step 1)
+round over: red 0 blue 2 -> agent win  (t=192.0s, decisions 5758, shots red 279 blue 360, aim presses 0)
+  replay tapped
+round start (run 665522, step 1)
+round over: red 0 blue 2 -> agent win  (t=35.1s, decisions 1052, shots red 68 blue 66, aim presses 0)
+  replay tapped
+round start (run 102970, step 1)
+round over: red 0 blue 2 -> agent win  (t=81.1s, decisions 2433, shots red 155 blue 140, aim presses 0)
+  replay tapped
+round start (run 118915, step 1)

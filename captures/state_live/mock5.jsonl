@@ -1,0 +1,10 @@
+{"red": 2, "blue": 3, "result": "win", "shots": [35, 19], "aim": true, "t": 23.8, "policy": "runs/best/ck2342e_endgame.pt", "red_ace": 1.0, "delay": 2, "map": "1"}
+{"red": 1, "blue": 3, "result": "win", "shots": [18, 23], "aim": true, "t": 17.6, "policy": "runs/t6/t7m2_110.pt", "red_ace": 1.0, "delay": 2, "map": "2"}
+{"red": 0, "blue": 2, "result": "win", "shots": [44, 21], "aim": true, "t": 32.0, "policy": "runs/t5/t8_f3_pick1.pt", "red_ace": null, "delay": 2, "map": "3"}
+{"red": 0, "blue": 2, "result": "win", "shots": [36, 22], "aim": true, "t": 25.5, "policy": "runs/t5/t8_f4_pick1.pt", "red_ace": null, "delay": 2, "map": "4"}
+{"red": 0, "blue": 2, "result": "win", "shots": [30, 21], "aim": true, "t": 22.6, "policy": "runs/t5/t8_f5_pick1.pt", "red_ace": null, "delay": 2, "map": "5"}
+{"red": 1, "blue": 3, "result": "win", "shots": [46, 33], "aim": true, "t": 27.8, "policy": "runs/best/ck2342e_endgame.pt", "red_ace": 1.0, "delay": 2, "map": "1"}
+{"red": 0, "blue": 3, "result": "win", "shots": [15, 14], "aim": true, "t": 16.2, "policy": "runs/t6/t7m2_110.pt", "red_ace": 1.0, "delay": 2, "map": "2"}
+{"red": 0, "blue": 2, "result": "win", "shots": [39, 33], "aim": true, "t": 35.1, "policy": "runs/t5/t8_f3_pick1.pt", "red_ace": null, "delay": 2, "map": "3"}
+{"red": 0, "blue": 2, "result": "win", "shots": [129, 118], "aim": true, "t": 79.1, "policy": "runs/t5/t8_f4_pick1.pt", "red_ace": null, "delay": 2, "map": "4"}
+{"red": 0, "blue": 2, "result": "win", "shots": [23, 25], "aim": true, "t": 21.0, "policy": "runs/t5/t8_f5_pick1.pt", "red_ace": null, "delay": 2, "map": "5"}

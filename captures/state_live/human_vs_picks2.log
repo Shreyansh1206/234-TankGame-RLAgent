@@ -1,0 +1,20 @@
+layout cutout-left
+pygame 2.6.1 (SDL 2.28.4, Python 3.10.12)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+map 5 (rmTank6P5) -> agent runs/t5/t8_f5_pick4.pt
+round start (run 756361, step 1)
+round over: red 0 blue 2 -> agent win  (t=33.0s, decisions 694, shots red 23 blue 37, aim presses 1, vetoes 7)
+round start (run 412559, step 1)
+round over: red 0 blue 0 -> agent draw  (t=66.0s, decisions 1438, shots red 50 blue 121, aim presses 12, vetoes 10)
+map 1 (rmTank6P) -> agent runs/best/ck2342e_endgame.pt
+round start (run 603378, step 2)
+round over: red 2 blue 3 -> agent win  (t=24.7s, decisions 567, shots red 27 blue 43, aim presses 13, vetoes 10)
+round start (run 399489, step 1)
+round over: red 2 blue 3 -> agent win  (t=22.3s, decisions 481, shots red 21 blue 28, aim presses 14, vetoes 10)
+round start (run 966752, step 1)
+round over: red 3 blue 1 -> agent loss  (t=42.1s, decisions 961, shots red 33 blue 74, aim presses 16, vetoes 21)
+map 3 (rmTank6P3) -> agent runs/t5/t8_f3_pick5.pt
+round start (run 842740, step 1)
+round over: red 0 blue 2 -> agent win  (t=132.4s, decisions 3018, shots red 117 blue 208, aim presses 20, vetoes 32)
+map 4 (rmTank6P4) -> agent runs/t5/t8_f4_pick4.pt
+round start (run 424991, step 1)

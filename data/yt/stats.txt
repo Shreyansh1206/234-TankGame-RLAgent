@@ -1,0 +1,32 @@
+VIDEOS: selected 1524, downloaded 1480 (47.7 GB), failed 46; labelled 1480 (349.4 h of video)
+resolutions: 688x480: 537, 686x480: 156, 640x360: 147, 640x480: 135, 854x480: 88, 480x360: 81
+videos containing at least one tank-arena segment: 576 of 1480; tank-arena footage 9.79 h in 1106 segments (median segment 21 s)
+
+BY ARENA / PLAYERS:
+  ice_arena_4p           4P   369 segments    3.25 h
+  sand_barriers          4P   329 segments    2.85 h
+  ice_6p                 6P   125 segments    1.93 h
+  sand_bricks_bushes     4P    94 segments    0.56 h
+  sand_rocks_bushes      4P    70 segments    0.50 h
+  sand_killing_6p        6P    65 segments    0.47 h
+  sand_gray_maze         4P    54 segments    0.23 h
+
+BUTTON VISIBILITY BY ARENA (segments all-visible / total, hours all-visible / total):
+  ice_arena_4p                  90/369 segments    0.47 /  3.25 h
+  sand_barriers                127/329 segments    0.67 /  2.85 h
+  ice_6p                         1/125 segments    0.01 /  1.93 h
+  sand_bricks_bushes            38/ 94 segments    0.17 /  0.56 h
+  sand_rocks_bushes             48/ 70 segments    0.29 /  0.50 h
+  sand_killing_6p                2/ 65 segments    0.01 /  0.47 h
+  sand_gray_maze                36/ 54 segments    0.14 /  0.23 h
+
+BUTTON VISIBILITY TAG (all expected buttons found and visible in >=95% of frames):
+  calibrated segments 1106: ALL VISIBLE 342 (1.77 h), NOT all visible 764 (8.02 h)
+    layout corner4 : 916 segments, visible 339 / not 577  (1.75 h visible, 5.64 h not)
+    layout side6   : 190 segments, visible 3 / not 187  (0.02 h visible, 2.37 h not)
+  not-visible breakdown (found/expected buttons): 0/4: 90, 0/6: 9, 1/4: 130, 1/6: 1, 2/4: 203, 3/4: 123, 3/6: 6, 4/4: 31, 4/6: 7, 5/6: 151, 6/6: 13
+  among fully-visible segments: mean visible fraction 1.000; mean fraction of button-frames pressed 0.284
+
+RESOLUTION x VISIBLE: 686x480: 49/144, 480x360: 3/36, 640x480: 3/74, 762x480: 0/2, 640x360: 2/66, 854x392: 0/0, 708x480: 28/42, 854x480: 2/21, 688x480: 219/539, 566x360: 0/0, 480x480: 0/1, 640x294: 0/6, 710x480: 12/24, 540x360: 0/0, 240x344: 0/4, 530x360: 0/0, 360x468: 0/0, 640x296: 0/9, 712x480: 11/17, 704x480: 1/6, 196x426: 0/0, 640x316: 0/0, 640x310: 0/0, 854x410: 0/0, 360x442: 0/0, 706x480: 10/25, 134x256: 0/0, 360x360: 0/0, 800x480: 0/0, 360x480: 0/1, 640x352: 0/0, 854x474: 0/1, 360x466: 0/0, 854x394: 0/0, 848x480: 0/10, 854x384: 0/11, 662x480: 0/0, 138x256: 0/0, 516x360: 0/0, 768x480: 0/7, 850x480: 0/0, 702x480: 1/1, 220x426: 0/0, 640x328: 0/0, 640x288: 0/14, 770x480: 0/0, 846x480: 0/0, 854x440: 0/0, 616x360: 0/0, 640x346: 0/0, 854x414: 0/1, 360x438: 0/0, 640x320: 0/2, 698x480: 0/8, 202x360: 0/0, 720x480: 0/4, 144x216: 0/0, 854x396: 0/2, 270x480: 0/7, 476x360: 0/0, 696x480: 0/0, 118x256: 0/0, 852x480: 0/0, 660x480: 0/2, 640x322: 0/0, 690x480: 1/2, 674x480: 0/0, 654x480: 0/0, 640x312: 0/0, 640x334: 0/0, 634x360: 0/3, 344x236: 0/0, 400x240: 0/0, 842x480: 0/0, 854x444: 0/6, 222x480: 0/0, 450x360: 0/0, 532x360: 0/0, 656x480: 0/0, 144x204: 0/0, 854x472: 0/0, 638x360: 0/1, 360x450: 0/0, 714x480: 0/0, 644x480: 0/0, 576x360: 0/0, 640x286: 0/0, 854x450: 0/0, 640x358: 0/5, 536x360: 0/0, 854x478: 0/0, 640x284: 0/2, 640x308: 0/0, 854x416: 0/0
+
+TOP CHANNELS by tank-arena hours: EAQ Gaming 6.7h, rgtime 0.2h, MR SEBITA 2.0 0.2h, ATRI FF 0.2h, وليد - Gaming 0.2h, Eduardo Vallejos 0.1h

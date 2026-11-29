@@ -1,0 +1,14 @@
+{"red": 2, "blue": 3, "result": "win", "shots": [36, 44], "t": 26.0, "policy": "runs/t2_aws/ck677x.pt", "red_ace": 0.6, "delay": 2}
+{"red": 2, "blue": 3, "result": "win", "shots": [53, 59], "t": 30.1, "policy": "runs/t2_aws/ck677x.pt", "red_ace": 0.6, "delay": 2}
+{"red": 2, "blue": 3, "result": "win", "shots": [45, 78], "t": 35.1, "policy": "runs/t2_aws/ck677x.pt", "red_ace": 0.6, "delay": 2}
+{"red": 0, "blue": 3, "result": "win", "shots": [22, 35], "t": 12.1, "policy": "runs/t2_aws/ck677x.pt", "red_ace": 0.6, "delay": 2}
+{"red": 1, "blue": 3, "result": "win", "shots": [39, 53], "t": 22.9, "policy": "runs/t2_aws/ck677x.pt", "red_ace": 0.6, "delay": 2}
+{"red": 1, "blue": 3, "result": "win", "shots": [27, 31], "t": 15.2, "policy": "runs/t2_aws/ck677x.pt", "red_ace": 0.6, "delay": 2}
+{"red": 2, "blue": 3, "result": "win", "shots": [77, 85], "t": 39.3, "policy": "runs/t2_aws/ck677x.pt", "red_ace": 0.6, "delay": 2}
+{"red": 2, "blue": 3, "result": "win", "shots": [40, 49], "t": 20.7, "policy": "runs/t2_aws/ck677x.pt", "red_ace": 0.6, "delay": 2}
+{"red": 1, "blue": 3, "result": "win", "shots": [33, 42], "t": 17.0, "policy": "runs/t2_aws/ck677x.pt", "red_ace": 0.6, "delay": 2}
+{"red": 2, "blue": 3, "result": "win", "shots": [36, 38], "t": 18.2, "policy": "runs/t2_aws/ck677x.pt", "red_ace": 0.6, "delay": 2}
+{"red": 3, "blue": 2, "result": "loss", "shots": [72, 87], "t": 43.5, "policy": "runs/t2_aws/ck677x.pt", "red_ace": 0.6, "delay": 2}
+{"red": 1, "blue": 3, "result": "win", "shots": [20, 30], "t": 12.2, "policy": "runs/t2_aws/ck677x.pt", "red_ace": 0.6, "delay": 2}
+{"red": 1, "blue": 3, "result": "win", "shots": [48, 62], "t": 29.4, "policy": "runs/t2_aws/ck677x.pt", "red_ace": 0.6, "delay": 2}
+{"red": 2, "blue": 3, "result": "win", "shots": [47, 46], "t": 23.3, "policy": "runs/t2_aws/ck677x.pt", "red_ace": 0.6, "delay": 2}

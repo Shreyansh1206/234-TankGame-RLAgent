@@ -1,0 +1,12 @@
+agent checkpoint: runs/t2_aws/ck1523s.pt
+layout emulator
+pygame 2.6.1 (SDL 2.28.4, Python 3.10.12)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+round start (run 319751, step 219)
+round over: red 0 blue 3 -> agent win  (t=20.8s, decisions 291, shots red 12 blue 17)
+round start (run 750198, step 1)
+round over: red 1 blue 3 -> agent win  (t=11.6s, decisions 261, shots red 8 blue 21)
+round start (run 877316, step 1)
+round over: red 0 blue 3 -> agent win  (t=7.6s, decisions 168, shots red 0 blue 17)
+round start (run 13607, step 1)
+round over: red 0 blue 3 -> agent win  (t=7.5s, decisions 168, shots red 0 blue 15)

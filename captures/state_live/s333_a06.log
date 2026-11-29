@@ -1,0 +1,15 @@
+layout emulator
+  replay tapped
+round start (run 469419, step 1)
+round over: red 2 blue 3 -> agent win  (t=25.2s, decisions 737)
+  replay tapped
+  replay tapped
+round start (run 449079, step 1)
+round over: red 3 blue 2 -> agent loss  (t=15.3s, decisions 459)
+  replay tapped
+  replay tapped
+round start (run 393222, step 1)
+round over: red 3 blue 2 -> agent loss  (t=28.7s, decisions 859)
+  replay tapped
+  replay tapped
+round start (run 253080, step 1)

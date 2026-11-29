@@ -1,0 +1,9 @@
+layout emulator
+pygame 2.6.1 (SDL 2.28.4, Python 3.10.12)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+map 3 (rmTank6P3) -> agent runs/t5/t8_f3_pick5.pt
+round start (run 223626, step 190)
+round over: red 2 blue 0 -> agent loss  (t=42.5s, decisions 1014, shots red 51 blue 60, aim presses 3)
+  replay tapped
+  replay tapped
+round start (run 928891, step 1)

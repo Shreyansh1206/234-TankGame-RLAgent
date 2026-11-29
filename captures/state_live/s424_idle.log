@@ -1,0 +1,22 @@
+layout emulator
+round start (run 294427, step 201)
+round over: red 0 blue 3 -> agent win  (t=41.6s, decisions 1020)
+  replay tapped
+round start (run 236483, step 1)
+round over: red 0 blue 3 -> agent win  (t=14.1s, decisions 422)
+  replay tapped
+round start (run 240124, step 1)
+round over: red 0 blue 3 -> agent win  (t=18.4s, decisions 551)
+  replay tapped
+round start (run 856947, step 1)
+round over: red 0 blue 3 -> agent win  (t=11.3s, decisions 338)
+  replay tapped
+round start (run 690436, step 1)
+round over: red 0 blue 3 -> agent win  (t=12.2s, decisions 366)
+  replay tapped
+round start (run 81540, step 1)
+round over: red 0 blue 3 -> agent win  (t=12.8s, decisions 384)
+  replay tapped
+round start (run 39653, step 1)
+round over: red 0 blue 3 -> agent win  (t=9.6s, decisions 287)
+  replay tapped

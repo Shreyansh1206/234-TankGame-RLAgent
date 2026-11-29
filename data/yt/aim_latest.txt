@@ -1,0 +1,7 @@
+press-downs analysed: 9279; random frames: 9474
+  barrel within  5 deg of an enemy: at presses 0.093   at random frames 0.079   (ratio 1.17x)
+  barrel within 10 deg of an enemy: at presses 0.183   at random frames 0.152   (ratio 1.21x)
+  barrel within 20 deg of an enemy: at presses 0.334   at random frames 0.287   (ratio 1.16x)
+  barrel within 45 deg of an enemy: at presses 0.546   at random frames 0.483   (ratio 1.13x)
+  median |aim error| at presses 38.5 deg (random 47.7); median distance to that enemy 338 game px
+  presses with an enemy within 450 px: n=6668, within 10 deg: 0.171

@@ -1,0 +1,93 @@
+layout emulator
+pygame 2.6.1 (SDL 2.28.4, Python 3.10.12)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+map 4 (rmTank6P4) -> agent runs/t5/t8_f4_pick3.pt
+round start (run 279175, step 1)
+round over: red 2 blue 0 -> agent loss  (t=83.0s, decisions 1689, shots red 62 blue 134, aim presses 7)
+map 3 (rmTank6P3) -> agent runs/t5/t8_f3_pick5.pt
+round start (run 950969, step 2)
+round over: red 0 blue 2 -> agent win  (t=28.3s, decisions 578, shots red 25 blue 37, aim presses 10)
+map 5 (rmTank6P5) -> agent runs/t5/t8_f5_pick3.pt
+round start (run 724422, step 1)
+round over: red 0 blue 2 -> agent win  (t=10.7s, decisions 230, shots red 7 blue 12, aim presses 11)
+round start (run 180723, step 1)
+round over: red 0 blue 2 -> agent win  (t=11.5s, decisions 289, shots red 5 blue 17, aim presses 11)
+map 2 (rmTank6P2) -> agent runs/t6/t7m2_110.pt
+round start (run 384614, step 1)
+round over: red 2 blue 3 -> agent win  (t=10.2s, decisions 160, shots red 14 blue 21, aim presses 11)
+round start (run 705041, step 1)
+round over: red 1 blue 3 -> agent win  (t=13.1s, decisions 196, shots red 13 blue 17, aim presses 11)
+round start (run 802589, step 1)
+round over: red 3 blue 2 -> agent loss  (t=17.2s, decisions 444, shots red 8 blue 32, aim presses 13)
+round start (run 171831, step 1)
+round over: red 3 blue 1 -> agent loss  (t=13.2s, decisions 228, shots red 14 blue 32, aim presses 15)
+round start (run 116208, step 2)
+round over: red 3 blue 1 -> agent loss  (t=18.7s, decisions 514, shots red 17 blue 33, aim presses 15)
+map 3 (rmTank6P3) -> agent runs/t5/t8_f3_pick5.pt
+round start (run 390609, step 1)
+round over: red 0 blue 2 -> agent win  (t=23.1s, decisions 355, shots red 12 blue 27, aim presses 18)
+round start (run 227219, step 1)
+round over: red 0 blue 2 -> agent win  (t=24.8s, decisions 575, shots red 25 blue 36, aim presses 19)
+round start (run 811851, step 1)
+round over: red 0 blue 2 -> agent win  (t=41.4s, decisions 728, shots red 33 blue 59, aim presses 22)
+map 4 (rmTank6P4) -> agent runs/t5/t8_f4_pick3.pt
+round start (run 446164, step 2)
+round over: red 0 blue 0 -> agent draw  (t=19.1s, decisions 536, shots red 7 blue 34, aim presses 26)
+round start (run 561703, step 2)
+round over: red 2 blue 0 -> agent loss  (t=35.8s, decisions 668, shots red 0 blue 0, aim presses 26)
+round start (run 725547, step 1)
+round over: red 0 blue 0 -> agent draw  (t=13.6s, decisions 315, shots red 0 blue 0, aim presses 26)
+map 5 (rmTank6P5) -> agent runs/t5/t8_f5_pick3.pt
+round start (run 108308, step 2)
+round over: red 0 blue 2 -> agent win  (t=22.2s, decisions 487, shots red 15 blue 27, aim presses 31)
+round start (run 371950, step 1)
+round over: red 0 blue 2 -> agent win  (t=20.5s, decisions 359, shots red 12 blue 28, aim presses 32)
+round start (run 301435, step 1)
+round over: red 0 blue 2 -> agent win  (t=15.4s, decisions 370, shots red 5 blue 23, aim presses 32)
+round start (run 34101, step 1)
+round over: red 0 blue 2 -> agent win  (t=20.0s, decisions 517, shots red 23 blue 22, aim presses 36)
+round start (run 76644, step 2)
+round over: red 0 blue 2 -> agent win  (t=14.7s, decisions 328, shots red 8 blue 19, aim presses 37)
+round start (run 242479, step 1)
+round over: red 0 blue 2 -> agent win  (t=25.4s, decisions 597, shots red 17 blue 30, aim presses 43)
+round start (run 592315, step 2)
+round over: red 0 blue 2 -> agent win  (t=17.4s, decisions 423, shots red 13 blue 25, aim presses 47)
+round start (run 824823, step 1)
+round over: red 0 blue 2 -> agent win  (t=17.9s, decisions 283, shots red 11 blue 27, aim presses 49)
+round start (run 561628, step 1)
+round over: red 2 blue 0 -> agent loss  (t=22.4s, decisions 341, shots red 11 blue 35, aim presses 50)
+round start (run 509513, step 1)
+round over: red 0 blue 2 -> agent win  (t=22.3s, decisions 339, shots red 16 blue 36, aim presses 51)
+round start (run 2073, step 2)
+round over: red 0 blue 2 -> agent win  (t=15.3s, decisions 265, shots red 11 blue 28, aim presses 54)
+round start (run 275842, step 2)
+round over: red 0 blue 2 -> agent win  (t=16.3s, decisions 358, shots red 0 blue 15, aim presses 56)
+round start (run 104509, step 1)
+round over: red 0 blue 2 -> agent win  (t=17.3s, decisions 402, shots red 12 blue 20, aim presses 57)
+round start (run 360442, step 1)
+round over: red 0 blue 2 -> agent win  (t=14.8s, decisions 410, shots red 14 blue 19, aim presses 58)
+round start (run 273938, step 1)
+round over: red 0 blue 2 -> agent win  (t=12.5s, decisions 346, shots red 13 blue 19, aim presses 61)
+map 1 (rmTank6P) -> agent runs/best/ck2342e_endgame.pt
+round start (run 448609, step 1)
+round over: red 0 blue 3 -> agent win  (t=9.0s, decisions 150, shots red 6 blue 16, aim presses 61)
+map 2 (rmTank6P2) -> agent runs/t6/t7m2_110.pt
+round start (run 671261, step 1)
+round over: red 2 blue 3 -> agent win  (t=20.0s, decisions 346, shots red 19 blue 32, aim presses 62)
+map 3 (rmTank6P3) -> agent runs/t5/t8_f3_pick5.pt
+round start (run 908777, step 1)
+round over: red 0 blue 2 -> agent win  (t=34.1s, decisions 597, shots red 22 blue 39, aim presses 63)
+map 4 (rmTank6P4) -> agent runs/t5/t8_f4_pick3.pt
+round start (run 558654, step 1)
+Traceback (most recent call last):
+  File "/home/shrey/Documents/234-agent/phone/state_live.py", line 328, in <module>
+    main()
+  File "/home/shrey/Documents/234-agent/phone/state_live.py", line 302, in main
+    act = agent.act_from(d) if isinstance(agent, BotTeam) else agent.act(); n_dec += 1
+  File "/home/shrey/Documents/234-agent/phone/ace_live.py", line 142, in act
+    o = self.ob.build(self.S, list(self.q), self.delay, self.applied); self.last_obs = o
+  File "/home/shrey/Documents/234-agent/phone/../sim/team_env.py", line 265, in build
+    g.score[side] / 3.0, g.score[1 - side] / 3.0] + (self._flag_feats(g, i, x, y) if FLAG_MODE else [])
+  File "/home/shrey/Documents/234-agent/phone/../sim/team_env.py", line 172, in _flag_feats
+    bucket = nav.turret_bucket(g.n) if gx.TURRETS_R else None     # map 4: danger-aware paths (volley timing)
+AttributeError: 'Nav' object has no attribute 'turret_bucket'

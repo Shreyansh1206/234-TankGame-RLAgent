@@ -1,0 +1,4 @@
+{"red": 0, "blue": 0, "result": "draw", "shots": [0, 9], "aim": true, "t": 4.5, "policy": "runs/best/ck2342e_endgame.pt", "red_ace": null, "delay": 2, "map": "1"}
+{"red": 0, "blue": 2, "result": "win", "shots": [50, 91], "aim": true, "t": 54.6, "policy": "runs/t5/t8_f3_pick5.pt", "red_ace": null, "delay": 2, "map": "3"}
+{"red": 0, "blue": 2, "result": "win", "shots": [28, 47], "aim": true, "t": 27.8, "policy": "runs/t5/t8_f3_pick5.pt", "red_ace": null, "delay": 2, "map": "3"}
+{"red": 0, "blue": 2, "result": "win", "shots": [53, 123], "aim": true, "t": 75.4, "policy": "runs/t5/t8_f3_pick5.pt", "red_ace": null, "delay": 2, "map": "3"}

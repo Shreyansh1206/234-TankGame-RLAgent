@@ -1,0 +1,5 @@
+{"red": 0, "blue": 3, "result": "win", "shots": [0, 28], "t": 17.3, "policy": "runs/t2_aws/ck2562e.pt", "red_ace": null, "delay": 2}
+{"red": 0, "blue": 3, "result": "win", "shots": [0, 9], "t": 9.5, "policy": "runs/t2_aws/ck2562e.pt", "red_ace": null, "delay": 2}
+{"red": 0, "blue": 3, "result": "win", "shots": [0, 19], "t": 13.1, "policy": "runs/t2_aws/ck2562e.pt", "red_ace": null, "delay": 2}
+{"red": 0, "blue": 3, "result": "win", "shots": [0, 16], "t": 9.8, "policy": "runs/t2_aws/ck2562e.pt", "red_ace": null, "delay": 2}
+{"red": 0, "blue": 3, "result": "win", "shots": [0, 15], "t": 10.7, "policy": "runs/t2_aws/ck2562e.pt", "red_ace": null, "delay": 2}

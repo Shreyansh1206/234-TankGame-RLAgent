@@ -1,0 +1,3 @@
+{"red": 0, "blue": 2, "result": "win", "shots": [52, 48], "aim": true, "t": 32.8, "policy": "runs/t5/t5b_450M.pt", "red_ace": null, "delay": 2, "map": "4"}
+{"red": 0, "blue": 2, "result": "win", "shots": [168, 197], "aim": true, "t": 104.1, "policy": "runs/t5/t5b_450M.pt", "red_ace": null, "delay": 2, "map": "4"}
+{"red": 0, "blue": 2, "result": "win", "shots": [81, 82], "aim": true, "t": 43.8, "policy": "runs/t5/t5b_450M.pt", "red_ace": null, "delay": 2, "map": "4"}

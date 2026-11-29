@@ -1,0 +1,5 @@
+{"red": 0, "blue": 2, "result": "win", "t": 90.0, "policy": "runs/t2_aws/ck424.pt", "red_ace": 0.6, "delay": 3}
+{"red": 0, "blue": 3, "result": "win", "t": 9.3, "policy": "runs/t2_aws/ck424.pt", "red_ace": 0.6, "delay": 3}
+{"red": 1, "blue": 3, "result": "win", "t": 30.0, "policy": "runs/t2_aws/ck424.pt", "red_ace": 0.6, "delay": 3}
+{"red": 0, "blue": 3, "result": "win", "t": 9.6, "policy": "runs/t2_aws/ck424.pt", "red_ace": 0.6, "delay": 3}
+{"red": 0, "blue": 3, "result": "win", "t": 15.9, "policy": "runs/t2_aws/ck424.pt", "red_ace": 0.6, "delay": 3}

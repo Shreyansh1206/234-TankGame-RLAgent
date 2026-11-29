@@ -1,0 +1,32 @@
+# local / secrets
+.venv/
+.claude/
+__pycache__/
+*.pyc
+tools/gamemod/mod.keystore
+# third-party game binaries (not redistributable)
+*.apk
+*.idsig
+*.droid
+# toolchains (download separately: Android SDK, JDK, scrcpy, platform-tools, UndertaleModTool)
+tools/platform-tools/
+tools/android-sdk/
+tools/jdk/
+tools/avd/
+# large raw data: recordings, frames, YouTube videos
+captures/*
+!captures/human_games/
+!captures/state_live/
+data/yt/raw/
+data/yt/thumbs*/
+# training checkpoints: only the final per-map picks + runs/best are tracked (all others stay local)
+runs/*
+!runs/best/
+!runs/t5/
+runs/t5/*
+!runs/t5/t8_f3_pick5.pt
+!runs/t5/t8_f4_pick4.pt
+!runs/t5/t8_f5_pick4.pt
+!runs/t6/
+runs/t6/*
+!runs/t6/t11m2_pick2.pt

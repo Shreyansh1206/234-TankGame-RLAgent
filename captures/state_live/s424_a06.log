@@ -1,0 +1,29 @@
+layout emulator
+round start (run 674610, step 2233)
+round over: red 0 blue 2 -> agent win  (t=90.0s, decisions 206)
+  replay tapped
+  replay tapped
+round start (run 167620, step 1)
+round over: red 0 blue 3 -> agent win  (t=9.3s, decisions 114)
+  replay tapped
+round start (run 711665, step 1)
+round over: red 1 blue 3 -> agent win  (t=30.0s, decisions 391)
+  replay tapped
+round start (run 197600, step 1)
+round over: red 0 blue 3 -> agent win  (t=9.6s, decisions 127)
+  replay tapped
+round start (run 395090, step 1)
+round over: red 0 blue 3 -> agent win  (t=15.9s, decisions 190)
+  replay tapped
+round start (run 395617, step 1)
+Exception in thread Thread-1 (_run):
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.10/threading.py", line 953, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/shrey/Documents/234-agent/phone/game_state.py", line 65, in _run
+    d = parse(line)
+  File "/home/shrey/Documents/234-agent/phone/game_state.py", line 38, in parse
+    v = e.split(","); t = dict(x=float(v[1]), y=float(v[2]), rot=float(v[3]), vx=float(v[4]), vy=float(v[5]), ammo=int(float(v[6])),
+ValueError: could not convert string to float: 'S'

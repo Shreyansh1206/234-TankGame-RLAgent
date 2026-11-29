@@ -1,0 +1,4 @@
+layout emulator
+map 3 (rmTank6P3) -> agent runs/t5/t5b_150M.pt
+round start (run 939611, step 182)
+round over: red 0 blue 2 -> agent win  (t=78.1s, decisions 2120, shots red 114 blue 131, aim presses 0)

@@ -1,0 +1,34 @@
+app came up squeezed - relaunching
+layout emulator
+map 4 (rmTank6P4) -> agent runs/t5/t5b_150M.pt
+round start (run 949367, step 185)
+round over: red 0 blue 2 -> agent win  (t=33.3s, decisions 772, shots red 49 blue 52, aim presses 0)
+  replay tapped
+round start (run 577065, step 1)
+round over: red 0 blue 2 -> agent win  (t=17.2s, decisions 514, shots red 37 blue 29, aim presses 0)
+  replay tapped
+round start (run 783420, step 1)
+round over: red 0 blue 2 -> agent win  (t=22.7s, decisions 680, shots red 48 blue 43, aim presses 0)
+  replay tapped
+round start (run 686789, step 1)
+round over: red 0 blue 2 -> agent win  (t=91.2s, decisions 2736, shots red 166 blue 165, aim presses 0)
+  replay tapped
+round start (run 538531, step 1)
+round over: red 0 blue 2 -> agent win  (t=32.4s, decisions 972, shots red 64 blue 51, aim presses 0)
+  replay tapped
+round start (run 50516, step 1)
+round over: red 0 blue 2 -> agent win  (t=19.4s, decisions 580, shots red 44 blue 30, aim presses 0)
+  replay tapped
+round start (run 239406, step 1)
+round over: red 0 blue 2 -> agent win  (t=20.6s, decisions 617, shots red 44 blue 30, aim presses 0)
+  replay tapped
+round start (run 687036, step 1)
+round over: red 0 blue 2 -> agent win  (t=18.6s, decisions 556, shots red 39 blue 35, aim presses 0)
+  replay tapped
+round start (run 936826, step 1)
+round over: red 0 blue 2 -> agent win  (t=18.8s, decisions 561, shots red 41 blue 30, aim presses 0)
+  replay tapped
+round start (run 5307, step 1)
+round over: red 0 blue 2 -> agent win  (t=32.1s, decisions 961, shots red 63 blue 54, aim presses 0)
+  replay tapped
+round start (run 456627, step 1)

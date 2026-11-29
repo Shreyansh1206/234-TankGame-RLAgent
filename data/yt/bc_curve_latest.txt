@@ -1,0 +1,8 @@
+
+LEARNING CURVE (mean over seeds):
+  0.10  train 0.23 h   gain +0.0104 (history-only +0.0276) nats   onset AUC 0.743 (history-only 0.801)   release AUC 0.673
+  0.25  train 0.67 h   gain +0.0232 (history-only +0.0292) nats   onset AUC 0.789 (history-only 0.802)   release AUC 0.739
+  0.50  train 1.31 h   gain +0.0277 (history-only +0.0308) nats   onset AUC 0.798 (history-only 0.804)   release AUC 0.759
+  0.75  train 1.96 h   gain +0.0288 (history-only +0.0309) nats   onset AUC 0.804 (history-only 0.805)   release AUC 0.764
+  1.00  train 2.63 h   gain +0.0305 (history-only +0.0317) nats   onset AUC 0.811 (history-only 0.806)   release AUC 0.767
+plot skipped: No module named 'matplotlib'

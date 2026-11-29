@@ -1,0 +1,104 @@
+layout emulator
+round start (run 634341, step 200)
+round over: red 2 blue 3 -> agent win  (t=31.7s, decisions 723)
+  replay tapped
+round start (run 164009, step 1)
+round over: red 3 blue 0 -> agent loss  (t=8.9s, decisions 266)
+  replay tapped
+round start (run 386125, step 1)
+round over: red 3 blue 1 -> agent loss  (t=8.4s, decisions 250)
+  replay tapped
+round start (run 666770, step 1)
+round over: red 3 blue 0 -> agent loss  (t=5.9s, decisions 175)
+  replay tapped
+round start (run 17075, step 1)
+round over: red 3 blue 0 -> agent loss  (t=4.7s, decisions 140)
+  replay tapped
+round start (run 911474, step 1)
+round over: red 0 blue 3 -> agent win  (t=12.5s, decisions 374)
+  replay tapped
+round start (run 28265, step 1)
+round over: red 3 blue 1 -> agent loss  (t=8.0s, decisions 240)
+  replay tapped
+round start (run 119463, step 1)
+round over: red 3 blue 2 -> agent loss  (t=9.9s, decisions 296)
+  replay tapped
+round start (run 108504, step 1)
+round over: red 3 blue 1 -> agent loss  (t=16.7s, decisions 501)
+  replay tapped
+round start (run 592980, step 1)
+round over: red 3 blue 1 -> agent loss  (t=15.9s, decisions 475)
+  replay tapped
+round start (run 883151, step 1)
+round over: red 3 blue 0 -> agent loss  (t=13.8s, decisions 412)
+  replay tapped
+round start (run 324911, step 1)
+round over: red 3 blue 2 -> agent loss  (t=17.8s, decisions 534)
+  replay tapped
+round start (run 329815, step 1)
+round over: red 3 blue 2 -> agent loss  (t=14.4s, decisions 430)
+  replay tapped
+round start (run 999021, step 1)
+round over: red 3 blue 0 -> agent loss  (t=10.0s, decisions 298)
+  replay tapped
+round start (run 457691, step 1)
+round over: red 3 blue 1 -> agent loss  (t=25.0s, decisions 749)
+  replay tapped
+round start (run 325867, step 1)
+round over: red 1 blue 3 -> agent win  (t=15.4s, decisions 462)
+  replay tapped
+round start (run 754461, step 1)
+round over: red 3 blue 0 -> agent loss  (t=7.2s, decisions 215)
+  replay tapped
+round start (run 294555, step 1)
+round over: red 3 blue 1 -> agent loss  (t=12.3s, decisions 369)
+  replay tapped
+round start (run 832749, step 1)
+round over: red 3 blue 0 -> agent loss  (t=8.5s, decisions 255)
+  replay tapped
+round start (run 627651, step 1)
+round over: red 3 blue 0 -> agent loss  (t=10.0s, decisions 297)
+  replay tapped
+round start (run 915610, step 1)
+round over: red 3 blue 1 -> agent loss  (t=7.8s, decisions 232)
+  replay tapped
+round start (run 747684, step 1)
+round over: red 3 blue 2 -> agent loss  (t=22.3s, decisions 668)
+  replay tapped
+round start (run 379877, step 1)
+round over: red 3 blue 2 -> agent loss  (t=24.6s, decisions 737)
+  replay tapped
+round start (run 443884, step 1)
+round over: red 3 blue 2 -> agent loss  (t=17.2s, decisions 514)
+  replay tapped
+round start (run 490976, step 1)
+round over: red 3 blue 0 -> agent loss  (t=13.7s, decisions 409)
+  replay tapped
+round start (run 604020, step 1)
+round over: red 3 blue 0 -> agent loss  (t=6.9s, decisions 207)
+  replay tapped
+round start (run 206511, step 1)
+round over: red 3 blue 0 -> agent loss  (t=6.5s, decisions 195)
+  replay tapped
+round start (run 462701, step 1)
+round over: red 3 blue 1 -> agent loss  (t=14.6s, decisions 438)
+  replay tapped
+round start (run 790721, step 1)
+round over: red 1 blue 3 -> agent win  (t=10.9s, decisions 325)
+  replay tapped
+round start (run 848550, step 1)
+round over: red 3 blue 1 -> agent loss  (t=17.9s, decisions 537)
+  replay tapped
+round start (run 125601, step 1)
+round over: red 3 blue 2 -> agent loss  (t=24.1s, decisions 722)
+  replay tapped
+round start (run 494192, step 1)
+round over: red 2 blue 3 -> agent win  (t=22.7s, decisions 681)
+  replay tapped
+round start (run 194039, step 1)
+round over: red 3 blue 2 -> agent loss  (t=16.0s, decisions 478)
+  replay tapped
+round start (run 825984, step 1)
+round over: red 2 blue 3 -> agent win  (t=12.4s, decisions 372)
+  replay tapped
+round start (run 683367, step 1)

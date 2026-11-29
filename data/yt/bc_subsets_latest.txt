@@ -1,0 +1,7 @@
+396126 examples, 232 videos; gain over the prev-state baseline (nats/example), mean over 4 splits
+subset                        n test      full   history  full-hist   onset AUC full / history
+all                            91134   +0.0302   +0.0324    -0.0021   0.796 / 0.795
+incoming shell (threat)         4338   +0.0355   +0.0392    -0.0037   0.790 / 0.796
+enemy lined up in front         5762   +0.0459   +0.0454    +0.0005   0.804 / 0.798
+enemy within 450 px            73746   +0.0300   +0.0320    -0.0020   0.794 / 0.792
+no enemy within 450 px         17388   +0.0313   +0.0334    -0.0022   0.803 / 0.801

@@ -1,0 +1,3 @@
+{"red": 0, "blue": 0, "result": "draw", "shots": [0, 467], "aim": false, "t": -449.0, "policy": "runs/t4/flag_329.pt", "red_ace": 0.6, "delay": 2}
+{"red": 0, "blue": 2, "result": "win", "shots": [0, 852], "aim": false, "t": -449.0, "policy": "runs/t4/flag_329.pt", "red_ace": 0.6, "delay": 2}
+{"red": 0, "blue": 2, "result": "win", "shots": [0, 432], "aim": false, "t": -449.0, "policy": "runs/t4/flag_329.pt", "red_ace": 0.6, "delay": 2}

@@ -1,0 +1,6 @@
+{"red": 0, "blue": 2, "result": "win", "shots": [54, 59], "aim": false, "t": 37.9, "policy": "runs/t4/flag_latest.pt", "red_ace": null, "delay": 2}
+{"red": 0, "blue": 2, "result": "win", "shots": [71, 74], "aim": false, "t": 35.8, "policy": "runs/t4/flag_latest.pt", "red_ace": null, "delay": 2}
+{"red": 0, "blue": 2, "result": "win", "shots": [133, 140], "aim": false, "t": 74.1, "policy": "runs/t4/flag_latest.pt", "red_ace": null, "delay": 2}
+{"red": 0, "blue": 2, "result": "win", "shots": [46, 44], "aim": false, "t": 23.5, "policy": "runs/t4/flag_latest.pt", "red_ace": null, "delay": 2}
+{"red": 0, "blue": 2, "result": "win", "shots": [94, 96], "aim": false, "t": 50.9, "policy": "runs/t4/flag_latest.pt", "red_ace": null, "delay": 2}
+{"red": 0, "blue": 2, "result": "win", "shots": [165, 171], "aim": false, "t": 91.1, "policy": "runs/t4/flag_latest.pt", "red_ace": null, "delay": 2}

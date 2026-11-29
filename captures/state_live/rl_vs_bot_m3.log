@@ -1,0 +1,6 @@
+layout emulator
+map 3 (rmTank6P3) -> agent runs/t4/flag_latest.pt
+round start (run 81066, step 193)
+round over: red 0 blue 2 -> agent win  (t=166.4s, decisions 4759, shots red 245 blue 293, aim presses 0)
+  replay tapped
+round start (run 541003, step 1)

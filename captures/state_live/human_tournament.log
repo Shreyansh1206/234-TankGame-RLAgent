@@ -1,0 +1,105 @@
+layout cutout-left
+pygame 2.6.1 (SDL 2.28.4, Python 3.10.12)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+map 5 (rmTank6P5) -> agent runs/t5/t8_f5_pick4.pt
+round start (run 271939, step 1)
+round over: red 0 blue 0 -> agent draw  (t=4.2s, decisions 93, shots red 0 blue 6, aim presses 0, vetoes 0)
+map 3 (rmTank6P3) -> agent runs/t5/t8_f3_pick5.pt
+round start (run 251220, step 2)
+round over: red 0 blue 2 -> agent win  (t=57.9s, decisions 1585, shots red 59 blue 94, aim presses 6, vetoes 8)
+map 2 (rmTank6P2) -> agent runs/t6/t11m2_pick2.pt
+round start (run 519621, step 1)
+round over: red 3 blue 2 -> agent loss  (t=21.1s, decisions 417, shots red 27 blue 17, aim presses 1, vetoes 2)
+map 1 (rmTank6P) -> agent runs/best/ck2342e_endgame.pt
+round start (run 465502, step 1)
+round over: red 2 blue 3 -> agent win  (t=15.9s, decisions 448, shots red 23 blue 31, aim presses 0, vetoes 0)
+map 5 (rmTank6P5) -> agent runs/t5/t8_f5_pick4.pt
+round start (run 894377, step 1)
+round over: red 2 blue 0 -> agent loss  (t=17.6s, decisions 430, shots red 24 blue 33, aim presses 1, vetoes 1)
+map 4 (rmTank6P4) -> agent runs/t5/t8_f4_pick4.pt
+round start (run 738119, step 1)
+round over: red 0 blue 2 -> agent win  (t=166.1s, decisions 4021, shots red 183 blue 291, aim presses 13, vetoes 0)
+map 3 (rmTank6P3) -> agent runs/t5/t8_f3_pick5.pt
+round start (run 2526, step 1)
+round over: red 2 blue 0 -> agent loss  (t=73.1s, decisions 1813, shots red 68 blue 127, aim presses 2, vetoes 12)
+map 2 (rmTank6P2) -> agent runs/t6/t11m2_pick2.pt
+round start (run 663056, step 1)
+round over: red 3 blue 1 -> agent loss  (t=27.5s, decisions 674, shots red 26 blue 16, aim presses 0, vetoes 3)
+map 1 (rmTank6P) -> agent runs/best/ck2342e_endgame.pt
+round start (run 32275, step 1)
+round over: red 2 blue 3 -> agent win  (t=20.3s, decisions 437, shots red 23 blue 27, aim presses 3, vetoes 0)
+map 5 (rmTank6P5) -> agent runs/t5/t8_f5_pick4.pt
+round start (run 212962, step 1)
+round over: red 0 blue 2 -> agent win  (t=14.0s, decisions 356, shots red 18 blue 25, aim presses 2, vetoes 1)
+map 4 (rmTank6P4) -> agent runs/t5/t8_f4_pick4.pt
+round start (run 454000, step 1)
+round over: red 0 blue 2 -> agent win  (t=59.2s, decisions 1277, shots red 66 blue 96, aim presses 4, vetoes 0)
+map 3 (rmTank6P3) -> agent runs/t5/t8_f3_pick5.pt
+round start (run 503082, step 1)
+round over: red 2 blue 0 -> agent loss  (t=82.9s, decisions 1860, shots red 90 blue 154, aim presses 2, vetoes 18)
+map 2 (rmTank6P2) -> agent runs/t6/t11m2_pick2.pt
+round start (run 555217, step 1)
+round over: red 3 blue 0 -> agent loss  (t=29.7s, decisions 712, shots red 26 blue 21, aim presses 0, vetoes 0)
+map 1 (rmTank6P) -> agent runs/best/ck2342e_endgame.pt
+round start (run 780768, step 1)
+round over: red 3 blue 0 -> agent loss  (t=17.1s, decisions 277, shots red 15 blue 31, aim presses 0, vetoes 0)
+map 5 (rmTank6P5) -> agent runs/t5/t8_f5_pick4.pt
+round start (run 968192, step 1)
+round over: red 0 blue 0 -> agent draw  (t=2.4s, decisions 59, shots red 0 blue 3, aim presses 0, vetoes 0)
+map 3 (rmTank6P3) -> agent runs/t5/t8_f3_pick5.pt
+round start (run 638533, step 2)
+round over: red 2 blue 0 -> agent loss  (t=184.7s, decisions 4178, shots red 173 blue 283, aim presses 8, vetoes 22)
+map 2 (rmTank6P2) -> agent runs/t6/t11m2_pick2.pt
+round start (run 923622, step 1)
+round over: red 3 blue 2 -> agent loss  (t=22.7s, decisions 343, shots red 16 blue 26, aim presses 2, vetoes 0)
+map 1 (rmTank6P) -> agent runs/best/ck2342e_endgame.pt
+round start (run 721948, step 1)
+round over: red 2 blue 3 -> agent win  (t=25.2s, decisions 510, shots red 31 blue 29, aim presses 2, vetoes 0)
+map 5 (rmTank6P5) -> agent runs/t5/t8_f5_pick4.pt
+round start (run 451572, step 1)
+round over: red 0 blue 2 -> agent win  (t=17.1s, decisions 267, shots red 13 blue 3, aim presses 1, vetoes 1)
+map 4 (rmTank6P4) -> agent runs/t5/t8_f4_pick4.pt
+round start (run 966125, step 1)
+round over: red 2 blue 0 -> agent loss  (t=27.2s, decisions 413, shots red 22 blue 46, aim presses 1, vetoes 0)
+map 3 (rmTank6P3) -> agent runs/t5/t8_f3_pick5.pt
+round start (run 927633, step 1)
+round over: red 2 blue 0 -> agent loss  (t=104.2s, decisions 2483, shots red 108 blue 186, aim presses 6, vetoes 8)
+map 2 (rmTank6P2) -> agent runs/t6/t11m2_pick2.pt
+round start (run 270243, step 1)
+round over: red 3 blue 2 -> agent loss  (t=21.6s, decisions 425, shots red 24 blue 27, aim presses 0, vetoes 2)
+map 1 (rmTank6P) -> agent runs/best/ck2342e_endgame.pt
+round start (run 556585, step 1)
+round over: red 3 blue 1 -> agent loss  (t=24.5s, decisions 704, shots red 26 blue 35, aim presses 1, vetoes 0)
+map 5 (rmTank6P5) -> agent runs/t5/t8_f5_pick4.pt
+round start (run 757416, step 1)
+round over: red 0 blue 0 -> agent draw  (t=1.9s, decisions 55, shots red 0 blue 3, aim presses 0, vetoes 0)
+map 3 (rmTank6P3) -> agent runs/t5/t8_f3_pick5.pt
+round start (run 35617, step 3)
+round over: red 2 blue 0 -> agent loss  (t=251.3s, decisions 6186, shots red 256 blue 421, aim presses 22, vetoes 72)
+map 2 (rmTank6P2) -> agent runs/t6/t11m2_pick2.pt
+round start (run 372207, step 2)
+round over: red 3 blue 2 -> agent loss  (t=34.3s, decisions 982, shots red 34 blue 37, aim presses 0, vetoes 4)
+map 1 (rmTank6P) -> agent runs/best/ck2342e_endgame.pt
+round start (run 412557, step 1)
+round over: red 3 blue 2 -> agent loss  (t=18.1s, decisions 347, shots red 20 blue 29, aim presses 1, vetoes 0)
+map 5 (rmTank6P5) -> agent runs/t5/t8_f5_pick4.pt
+round start (run 514363, step 1)
+round over: red 2 blue 0 -> agent loss  (t=114.1s, decisions 2578, shots red 109 blue 202, aim presses 9, vetoes 29)
+map 4 (rmTank6P4) -> agent runs/t5/t8_f4_pick4.pt
+round start (run 545307, step 1)
+round over: red 0 blue 0 -> agent draw  (t=1.3s, decisions 21, shots red 0 blue 1, aim presses 0, vetoes 0)
+map 3 (rmTank6P3) -> agent runs/t5/t8_f3_pick5.pt
+round start (run 67875, step 2)
+round over: red 2 blue 0 -> agent loss  (t=50.9s, decisions 1252, shots red 43 blue 84, aim presses 1, vetoes 16)
+map 2 (rmTank6P2) -> agent runs/t6/t11m2_pick2.pt
+round start (run 94052, step 1)
+round over: red 3 blue 2 -> agent loss  (t=24.5s, decisions 461, shots red 20 blue 20, aim presses 1, vetoes 5)
+map 1 (rmTank6P) -> agent runs/best/ck2342e_endgame.pt
+round start (run 652057, step 1)
+round over: red 2 blue 3 -> agent win  (t=31.5s, decisions 651, shots red 28 blue 47, aim presses 0, vetoes 0)
+map 5 (rmTank6P5) -> agent runs/t5/t8_f5_pick4.pt
+round start (run 388190, step 1)
+round over: red 0 blue 2 -> agent win  (t=52.4s, decisions 1226, shots red 51 blue 81, aim presses 0, vetoes 5)
+map 4 (rmTank6P4) -> agent runs/t5/t8_f4_pick4.pt
+round start (run 945135, step 1)
+round over: red 2 blue 0 -> agent loss  (t=718.8s, decisions 16656, shots red 718 blue 1258, aim presses 22, vetoes 0)

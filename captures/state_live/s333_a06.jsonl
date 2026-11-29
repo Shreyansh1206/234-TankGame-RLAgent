@@ -1,0 +1,3 @@
+{"red": 2, "blue": 3, "result": "win", "t": 25.2, "policy": "runs/t2_aws/ck333.pt", "red_ace": 0.6, "delay": 3}
+{"red": 3, "blue": 2, "result": "loss", "t": 15.3, "policy": "runs/t2_aws/ck333.pt", "red_ace": 0.6, "delay": 3}
+{"red": 3, "blue": 2, "result": "loss", "t": 28.7, "policy": "runs/t2_aws/ck333.pt", "red_ace": 0.6, "delay": 3}

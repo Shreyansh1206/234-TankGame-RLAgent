@@ -1,0 +1,16 @@
+{"red": 2, "blue": 3, "result": "win", "shots": [44, 42], "aim": true, "t": 28.5, "policy": "runs/best/ck2770e_vs_friend_5_4.pt", "red_ace": 1.0, "delay": 2}
+{"red": 3, "blue": 1, "result": "loss", "shots": [37, 34], "aim": true, "t": 17.5, "policy": "runs/best/ck2770e_vs_friend_5_4.pt", "red_ace": 1.0, "delay": 2}
+{"red": 0, "blue": 3, "result": "win", "shots": [19, 16], "aim": true, "t": 7.7, "policy": "runs/best/ck2770e_vs_friend_5_4.pt", "red_ace": 1.0, "delay": 2}
+{"red": 0, "blue": 3, "result": "win", "shots": [21, 25], "aim": true, "t": 12.4, "policy": "runs/best/ck2770e_vs_friend_5_4.pt", "red_ace": 1.0, "delay": 2}
+{"red": 0, "blue": 3, "result": "win", "shots": [31, 24], "aim": true, "t": 14.2, "policy": "runs/best/ck2770e_vs_friend_5_4.pt", "red_ace": 1.0, "delay": 2}
+{"red": 0, "blue": 3, "result": "win", "shots": [20, 19], "aim": true, "t": 10.1, "policy": "runs/best/ck2770e_vs_friend_5_4.pt", "red_ace": 1.0, "delay": 2}
+{"red": 0, "blue": 3, "result": "win", "shots": [27, 22], "aim": true, "t": 10.9, "policy": "runs/best/ck2770e_vs_friend_5_4.pt", "red_ace": 1.0, "delay": 2}
+{"red": 2, "blue": 3, "result": "win", "shots": [47, 43], "aim": true, "t": 22.8, "policy": "runs/best/ck2770e_vs_friend_5_4.pt", "red_ace": 1.0, "delay": 2}
+{"red": 1, "blue": 3, "result": "win", "shots": [25, 23], "aim": true, "t": 12.1, "policy": "runs/best/ck2770e_vs_friend_5_4.pt", "red_ace": 1.0, "delay": 2}
+{"red": 1, "blue": 3, "result": "win", "shots": [39, 35], "aim": true, "t": 16.9, "policy": "runs/best/ck2770e_vs_friend_5_4.pt", "red_ace": 1.0, "delay": 2}
+{"red": 1, "blue": 3, "result": "win", "shots": [26, 25], "aim": true, "t": 14.2, "policy": "runs/best/ck2770e_vs_friend_5_4.pt", "red_ace": 1.0, "delay": 2}
+{"red": 0, "blue": 3, "result": "win", "shots": [17, 14], "aim": true, "t": 7.3, "policy": "runs/best/ck2770e_vs_friend_5_4.pt", "red_ace": 1.0, "delay": 2}
+{"red": 0, "blue": 3, "result": "win", "shots": [20, 17], "aim": true, "t": 8.4, "policy": "runs/best/ck2770e_vs_friend_5_4.pt", "red_ace": 1.0, "delay": 2}
+{"red": 0, "blue": 3, "result": "win", "shots": [18, 15], "aim": true, "t": 7.6, "policy": "runs/best/ck2770e_vs_friend_5_4.pt", "red_ace": 1.0, "delay": 2}
+{"red": 0, "blue": 3, "result": "win", "shots": [18, 18], "aim": true, "t": 10.2, "policy": "runs/best/ck2770e_vs_friend_5_4.pt", "red_ace": 1.0, "delay": 2}
+{"red": 1, "blue": 3, "result": "win", "shots": [27, 13], "aim": true, "t": 10.8, "policy": "runs/best/ck2770e_vs_friend_5_4.pt", "red_ace": 1.0, "delay": 2}
